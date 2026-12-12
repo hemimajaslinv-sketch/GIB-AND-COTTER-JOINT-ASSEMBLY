@@ -33,6 +33,8 @@ The drawing gives no absolute dimensions, and the material is not stated in the 
 A gib and cotter joint connects two rods in axial tension. The rod end and the socket end each have a rectangular slot across the axis. The cotter, a flat tapered wedge (1:30), passes through both slots. The gib, a U-shaped strip, sits between the cotter and the socket (or rod) so that the cotter bears on the gib, not directly on the socket. Driving the cotter in pulls the two parts together and locks them. The gib protects the socket from wear and makes the joint easier to adjust and dismantle.
 
 The drawing gives all dimensions in multiples of D (the rod diameter). The proportions read from the drawing are:
+![Uploading image.png…]()
+
 
 Dimension	Ratio to D	Value for D = 40 mm
 Rod diameter, d	1.0 D	40 mm
@@ -85,6 +87,8 @@ Identify which component failed in the test (for example, the rod at the slot or
 Discuss the reasons for any difference, such as friction at the gib, misalignment of the slots, and the simplified shear area.
 
 ## 5. Output
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/832b292d-71d3-4d33-9d4d-0e34dc60526b" />
+
 ## 8. Conclusion
 
 The gib and cotter joint can safely carry an axial load of about 46.6 kN, with D = 40 mm. Tension of the rod at the slot governs the design. The socket, both shear checks, and the crushing checks all have adequate margin.
